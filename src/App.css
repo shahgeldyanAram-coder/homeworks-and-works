@@ -7,6 +7,12 @@ body {
 
 }
 
+h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .container {
   display: flex;
   flex-direction: column;
@@ -27,7 +33,7 @@ input {
 
 button {
   padding: 10px;
-  background-color: #4CAF50;
+  background-color: #46b849;
   color: white;
   border: none;
   border-radius: 5px;
@@ -35,6 +41,10 @@ button {
   cursor: pointer;
 }
 
+p {
+  color: red
+}
+
 button:hover {
-  background-color: #45a049;
+  background-color: #439847;
 }
