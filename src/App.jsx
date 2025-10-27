@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { SingIn } from './SingIn'
+import { Register } from './Register'
 import './App.css'
 
 
@@ -8,7 +9,8 @@ function App() {
 
   return (
     <>
-      <SingIn />
+      {/* <SingIn /> */}
+      <Register />
     </>
   )
 }

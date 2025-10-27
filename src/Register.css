@@ -1,0 +1,63 @@
+body {
+    background-color: #2e2a2a;
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+    text-align: center;
+    color: #fff;
+}
+
+#form {
+    text-align: left;
+}
+
+#form .form-field label {
+    font-size: 12px;
+}
+
+#form .form-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 8px;
+}
+
+#form .form-field input {
+    padding: 0.3em;
+    font-size: 1em;
+    border-radius: 0.3em;
+    border: none;
+}
+
+select {
+    border-radius: 0.3em;
+    padding: 0.3em;
+    font-size: 1em;
+    border: 1px solid;
+
+}
+
+#form .action {
+    display: flex;
+    justify-content: right;
+}
+
+.error {
+    display: flex;
+    margin: 0px 8px 0px 0px;
+    font-size: 0.8em;
+    color: red;
+    justify-content: right;
+
+
+}
+
+
+#RegisterButton {
+    background-color: #fff;
+    padding: 0.5em;
+    font-size: 1em;
+    color: #fff;
+    background-color: black;
+    border-radius: 0.5em;
+    border: none;
+}
