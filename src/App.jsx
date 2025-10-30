@@ -1,7 +1,7 @@
 import { useState } from 'react'
-import { SingIn } from './SingIn'
+
 import { Register } from './Register'
-import './App.css'
+import './css/App.css'
 
 
 function App() {
